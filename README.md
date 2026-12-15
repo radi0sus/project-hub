@@ -77,6 +77,8 @@ The code and web applications have not undergone peer review in the scientific s
 ### Tables, reports, ORTEP plots
 - [`ciflordg-web`](https://github.com/radi0sus/ciflordg-web/) *CIF reporting, ORTEP-style plotting, and XYZ export.* `JavaScript` `HTML`
   - [Try it here.](https://radi0sus.github.io/ciflordg-web/)
+- [`XtalContacts`](https://github.com/radi0sus/XtalContacts) *Explore intermolecular contacts, like H-bonding, π⋯π, C-H⋯π interactions, PLATON compatible.* `JavaScript` `HTML`
+  - [Try it here.](https://radi0sus.github.io/XtalContacts/)
 - [`cifpal`](https://github.com/radi0sus/cifpal/) *Tables with selected bond lengths and angles from CIF (Crystallographic Information File).* `Python`
 - [`tablemaster-web`](https://github.com/radi0sus/tablemaster-web/) *Crystal data and structure refinement details from up to five CIFs.* `JavaScript` `HTML`
   - [Try it here.](https://radi0sus.github.io/tablemaster-web/)
